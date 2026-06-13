@@ -14,3 +14,5 @@ INSERT INTO order_product_map VALUES (default, 1, 1);
 INSERT INTO order_product_map VALUES (default, 1, 3);
 INSERT INTO order_product_map VALUES (default, 2, 3);
 INSERT INTO order_product_map VALUES (default, 3, 2);
+
+ALTER TABLE customers ALTER COLUMN id RESTART WITH 100;

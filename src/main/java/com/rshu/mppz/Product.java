@@ -2,13 +2,9 @@ package com.rshu.mppz;
 
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotEmpty;
-import lombok.Getter;
-import lombok.Setter;
 
 @Entity
 @Table(name = "products")
-@Getter
-@Setter
 public class Product {
     @Id
     @Column(name = "id")
@@ -22,5 +18,29 @@ public class Product {
     @Column(name = "price")
     @NotEmpty
     private Double price;
+
+    public Integer getProductId() {
+        return productId;
+    }
+
+    public void setProductId(Integer productId) {
+        this.productId = productId;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public Double getPrice() {
+        return price;
+    }
+
+    public void setPrice(Double price) {
+        this.price = price;
+    }
 
 }
